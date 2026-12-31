@@ -39,7 +39,7 @@ The lower bound and construction are independent arguments, both using the colum
 
 ## Scope of the implementation claim
 
-The [dit patch](https://github.com/ozimchuk/dit/commit/271c8079ec9c92a92fdd7f9ea0511d92ff674946) evaluates the formula for three positive input rows. `TernaryChannel.weights_correct` proves that the real-arithmetic specification returns (R* − I(X;Y), R*) in bits after normalizing nonnegative weights with positive row sums. The first value is excess functional information. Its reference quantity is mutual information, whereas the correction in the formula above is relative to functional information.
+The [real-arithmetic evaluator](TernaryChannel/Evaluation.lean) normalizes a nonnegative table with three positive row sums. The theorem `TernaryChannel.weights_correct` proves that it returns (R* − I(X;Y), R*) in bits. The first value is excess functional information. Its reference quantity is mutual information, whereas the correction in the formula above is relative to functional information.
 
 The Lean proof does not model Python, NumPy rounding, the surrounding reduction logic or the wall-clock performance of the implementation. The entropy objective may differ from an integer code length for one message.
 

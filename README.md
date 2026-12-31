@@ -20,7 +20,7 @@ How much information does a receiver need to sample from one of three distributi
 
 The [comparison with earlier work](results/ternary-channel/README.md#relation-to-prior-work) explains how the calculation relates to multiway couplings and functional information.
 
-[Two-page proof](results/ternary-channel/proof.pdf) · [Lean theorem](results/ternary-channel/TernaryChannel.lean) · [Python implementation in a dit fork](https://github.com/ozimchuk/dit/commit/271c8079ec9c92a92fdd7f9ea0511d92ff674946)
+[Two-page proof](results/ternary-channel/proof.pdf) · [Lean theorem](results/ternary-channel/TernaryChannel.lean) · [Evaluation in bits](results/ternary-channel/TernaryChannel/Evaluation.lean)
 
 ## Check the proofs
 
