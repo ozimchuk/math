@@ -1,0 +1,6 @@
+name = "fpp"
+defaultTargets = ["FPP"]
+
+[[lean_lib]]
+name = "FPP"
+roots = ["FPP", "FPP.Consequences", "FPP.Tally", "FPP.ExponentialSearch", "FPP.OccupiedLengths"]

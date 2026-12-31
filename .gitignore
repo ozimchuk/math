@@ -1,0 +1,6 @@
+/.lake/
+/.direnv/
+*.olean
+*.ilean
+*.trace
+.DS_Store
